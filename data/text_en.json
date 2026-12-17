@@ -1,0 +1,15 @@
+{
+ "_about": "Every word players read from these rules. Keys only in code.",
+ "craft_missing": "You need {n} more {item}.",
+ "craft_bag_full": "Your bag is full.",
+ "craft_level": "You need to be level {n}.",
+ "craft_no_station": "You need a {station} for this.",
+ "portal_round_set": "{n} of 3 set.",
+ "portal_open": "The portal is open.",
+ "portal_all_five": "All five set.",
+ "save_newer": "This save is from a newer version of the game.",
+ "craft_unknown": "You can't make that here.",
+ "save_restored": "Your last save couldn't be read, so we loaded the newest one that could.",
+ "save_none_good": "None of your saves could be read. We kept them all, untouched.",
+  "first_fight.help": "{jump} jump   {dodge} roll   {attack} hit or dig   {lock} lock on   Wheel or 1-9 tools   Tab bag   Esc settings"
+}

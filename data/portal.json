@@ -1,0 +1,39 @@
+{
+ "_about": "Portal rounds (PLAN.md, Wave 16 Dec). Each island hides 5 rounds; any 3 open the ring. Rounds and the open portal count for the whole group. Only rounds 1-3 give XP, so a player who sets just 3 is never behind. Rounds 4 and 5 give a special reward instead (a kite part, a look, a recipe), never XP you need.",
+ "roundsPerIsland": {
+  "v": 5,
+  "src": "plan"
+ },
+ "roundsToOpen": {
+  "v": 3,
+  "src": "plan"
+ },
+ "kinds": {
+  "v": [
+   "tough_enemy",
+   "deep_dungeon",
+   "local_job",
+   "puzzle",
+   "hidden"
+  ],
+  "src": "plan"
+ },
+ "xpRounds": {
+  "v": 3,
+  "src": "plan",
+  "why": "Wave: rounds 4 and 5 give no XP you need"
+ },
+ "extraRewards": {
+  "v": {
+   "4": "kite_sail_storm",
+   "5": "reward_look"
+  },
+  "src": "plan",
+  "why": "Wave: a kite part, a look or a recipe. Each island's data can override these ids; which reward exactly is not decided"
+ },
+ "roundXpFrom": {
+  "v": "path.presets.ours.rxp x path.presets.ours.rounds / xpRounds",
+  "src": "ours",
+  "why": "job 3 planned 4 rounds of XP a map; the same total now comes from 3 rounds, so the XP plan doesn't change"
+ }
+}

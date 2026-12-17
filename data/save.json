@@ -1,0 +1,6 @@
+{
+ "_about": "Save rules (STANDARDS rule 5). Character and world are separate files. Only the seed and what players changed are saved.",
+ "saveVersion": {"v": 2, "src": "ours", "why": "v1 is the first draft shape kept only to prove old saves still open (tests/fixtures)"},
+ "islandMakerVersion": {"v": 1, "src": "plan", "why": "bump when the island maker changes; visited islands keep their old version"},
+ "sectionSize": {"v": 16, "src": "plan", "why": "job 2 netcode: edits grouped per 16x16x16 section"}
+}

@@ -1,0 +1,15 @@
+{
+ "_about": "Map 1. 1 block = 1 m. x and z count from the middle of the island, y 0 is the meadow. All numbers are first guesses.",
+ "seed": 16, "across": 210, "deep": 108,
+ "spawn": [4, 62], "village": [-44, 14], "portal": [10, -66], "cave": [46, 26], "pond": [22, 22],
+ "hills": [[10, -64, 27, 30], [62, -22, 15, 26], [-70, -34, 12, 24], [-20, 66, 5, 20], [72, 36, 8, 18]],
+ "roads": [[[4, 62], [-6, 40], [-30, 24], [-44, 14]], [[-44, 14], [-26, -8], [-12, -26], [-26, -44], [-8, -54], [10, -62]], [[-6, 40], [20, 38], [38, 30], [46, 26]]],
+ "blocks": {
+  "1": {"id": "grass", "tiles": [0, 1, 2], "dig_s": 0.35, "gives": 2}, "2": {"id": "dirt", "tiles": [2, 2, 2], "dig_s": 0.3}, "3": {"id": "clay", "tiles": [3, 3, 3], "dig_s": 0.45},
+  "4": {"id": "stone", "tiles": [4, 4, 4], "dig_s": 0.7}, "5": {"id": "deep stone", "tiles": [5, 5, 5], "dig_s": 1.0}, "6": {"id": "sand", "tiles": [6, 6, 6], "dig_s": 0.25},
+  "7": {"id": "road", "tiles": [7, 2, 2], "dig_s": 0.5}, "8": {"id": "planks", "tiles": [8, 8, 8], "dig_s": 0.45}, "9": {"id": "log", "tiles": [10, 9, 10], "dig_s": 0.5},
+  "10": {"id": "thatch", "tiles": [11, 11, 11], "dig_s": 0.25}, "11": {"id": "cobble", "tiles": [12, 12, 12], "dig_s": 0.7}, "12": {"id": "ember ore", "tiles": [13, 13, 13], "dig_s": 1.1},
+  "13": {"id": "pale stone", "tiles": [14, 14, 14], "dig_s": 0.9}, "14": {"id": "peat", "tiles": [15, 15, 15], "dig_s": 0.3}, "15": {"id": "log", "tiles": [10, 9, 10], "dig_s": 0.9, "gives": 9}
+ },
+ "dig": {"reach": 5.5, "stack": 999}
+}

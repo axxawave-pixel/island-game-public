@@ -1,0 +1,11 @@
+{
+ "_about": "Loot is per person: the host rolls once for every player who helped, with that player's own counters. No grinding for random drops: every 'maybe' drop has sureBy = the most kills it can ever take. Weights and counts are guesses.",
+ "helpedWithin_s": {"v": 30, "src": "guess", "why": "you get loot if you hit the enemy or were within 20 m in the last 30 s"},
+ "helpedRange_m": {"v": 20, "src": "guess", "why": "a friend fighting nearby counts even if their arrow missed"},
+ "tables": {
+  "small":    {"always": {"reed_fibre": [1, 2]}, "maybe": []},
+  "standard": {"always": {"reed_fibre": [1, 1]}, "maybe": [{"id": "ore_copper", "count": [1, 2], "chance": 0.35, "sureBy": 4}]},
+  "elite":    {"always": {"ore_copper": [2, 3]}, "maybe": [{"id": "trinket_lamp", "count": [1, 1], "chance": 0.1, "sureBy": 8, "once": true}]},
+  "boss":     {"always": {"bar_copper": [4, 4]}, "maybe": []}
+ }
+}

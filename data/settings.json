@@ -1,0 +1,64 @@
+{
+ "_about": "Every setting: its name, range and start value. The menu builds itself from this file. Kinds: slide, pick, switch, key. Owner's rules (16 Dec): use the names other games use, and no graphics setting may turn its feature off completely.",
+ "tabs": [
+  {"id": "graphics", "name": "Graphics", "rows": [
+   {"id": "window", "kind": "pick", "name": "Display mode", "start": "borderless", "picks": [["full", "Fullscreen"], ["borderless", "Borderless"], ["window", "Windowed"]], "hint": "Borderless is the easiest for switching to other windows."},
+   {"id": "quality", "kind": "pick", "name": "Graphics preset", "start": "high", "picks": [["low", "Low"], ["medium", "Medium"], ["high", "High"], ["ultra", "Ultra"], ["custom", "Custom"]], "hint": "Sets shadows, lighting, edges and grass together."},
+   {"id": "shadows", "kind": "pick", "name": "Shadow quality", "start": "high", "picks": [["low", "Low"], ["medium", "Medium"], ["high", "High"], ["ultra", "Ultra"]], "hint": "Sharper shadows that reach further. Costs a lot of FPS."},
+   {"id": "light", "kind": "pick", "name": "Ambient occlusion", "start": "high", "picks": [["low", "Low"], ["medium", "Medium"], ["high", "High"]], "hint": "Soft shading in corners and under things."},
+   {"id": "edges", "kind": "pick", "name": "Anti-aliasing", "start": "msaa2", "picks": [["fxaa", "FXAA"], ["msaa2", "MSAA 2x"], ["msaa4", "MSAA 4x"]], "hint": "Smooths jagged edges. FXAA is the fastest."},
+   {"id": "grass", "kind": "slide", "name": "Grass density", "start": 100, "min": 50, "max": 100, "step": 10, "unit": "%", "hint": "Less grass gives more FPS."},
+   {"id": "sharpness", "kind": "slide", "name": "Render scale", "start": 100, "min": 70, "max": 100, "step": 5, "unit": "%", "hint": "Lower gives much more FPS but a softer picture."},
+   {"id": "fps_limit", "kind": "pick", "name": "Max FPS", "start": "240", "picks": [["30", "30"], ["60", "60"], ["120", "120"], ["144", "144"], ["165", "165"], ["240", "240"]], "hint": "Match your monitor. Lower keeps the PC cooler."},
+   {"id": "vsync", "kind": "switch", "name": "VSync", "start": false, "hint": "Stops screen tearing. Adds a little input delay."}
+  ]},
+  {"id": "camera", "name": "Camera", "rows": [
+   {"id": "mouse", "kind": "slide", "name": "Mouse sensitivity", "start": 100, "min": 10, "max": 300, "step": 5, "unit": "%", "hint": "How fast the camera turns with a mouse."},
+   {"id": "stick", "kind": "slide", "name": "Controller sensitivity", "start": 100, "min": 20, "max": 250, "step": 5, "unit": "%", "hint": "How fast the camera turns with a controller."},
+   {"id": "flip_y", "kind": "switch", "name": "Invert Y-axis", "start": false, "hint": "Swaps camera up and down."},
+   {"id": "flip_x", "kind": "switch", "name": "Invert X-axis", "start": false, "hint": "Swaps camera left and right."},
+   {"id": "fov", "kind": "slide", "name": "Field of view (FOV)", "start": 90, "min": 70, "max": 120, "step": 1, "unit": "°", "hint": "Higher shows more around you."},
+   {"id": "distance", "kind": "slide", "name": "Camera distance", "start": 100, "min": 50, "max": 160, "step": 5, "unit": "%", "hint": "How far the camera is behind you."},
+   {"id": "shoulder", "kind": "slide", "name": "Camera offset", "start": 0, "min": -100, "max": 100, "step": 10, "unit": "%", "hint": "0 is centered. Move it for an over-the-shoulder view."},
+   {"id": "smooth", "kind": "slide", "name": "Camera smoothing", "start": 50, "min": 0, "max": 100, "step": 10, "unit": "%", "hint": "Higher makes the camera glide after you."},
+   {"id": "shake", "kind": "slide", "name": "Camera shake", "start": 100, "min": 0, "max": 150, "step": 10, "unit": "%", "hint": "How much hits shake the camera."}
+  ]},
+  {"id": "audio", "name": "Audio", "rows": [
+   {"id": "vol_all", "kind": "slide", "name": "Master volume", "start": 80, "min": 0, "max": 100, "step": 5, "unit": "%", "hint": "All sound in the game."},
+   {"id": "vol_effects", "kind": "slide", "name": "Effects volume", "start": 100, "min": 0, "max": 100, "step": 5, "unit": "%", "hint": "Combat, footsteps and enemies."},
+   {"id": "vol_world", "kind": "slide", "name": "Ambient volume", "start": 100, "min": 0, "max": 100, "step": 5, "unit": "%", "hint": "Wind, rain, animals and caves. Not in the game yet."},
+   {"id": "vol_music", "kind": "slide", "name": "Music volume", "start": 80, "min": 0, "max": 100, "step": 5, "unit": "%", "hint": "Not in the game yet."},
+   {"id": "mute_away", "kind": "switch", "name": "Mute in background", "start": true, "hint": "Mutes the game while you're in another window."}
+  ]},
+  {"id": "keys", "name": "Controls", "rows": [
+   {"id": "key_forward", "kind": "key", "name": "Move forward", "action": "forward", "start": "key:W"},
+   {"id": "key_back", "kind": "key", "name": "Move back", "action": "back", "start": "key:S"},
+   {"id": "key_left", "kind": "key", "name": "Move left", "action": "left", "start": "key:A"},
+   {"id": "key_right", "kind": "key", "name": "Move right", "action": "right", "start": "key:D"},
+   {"id": "key_jump", "kind": "key", "name": "Jump", "action": "jump", "start": "key:Space"},
+   {"id": "key_dodge", "kind": "key", "name": "Dodge roll", "action": "dodge", "start": "key:Shift"},
+   {"id": "key_attack", "kind": "key", "name": "Attack / dig", "action": "attack", "start": "mouse:1"},
+   {"id": "key_place", "kind": "key", "name": "Place block", "action": "place", "start": "mouse:2"},
+   {"id": "key_lock", "kind": "key", "name": "Lock on", "action": "lock", "start": "key:Q"}
+  ]},
+  {"id": "game", "name": "Gameplay", "rows": [
+   {"id": "brightness", "kind": "slide", "name": "Brightness", "start": 100, "min": 60, "max": 160, "step": 5, "unit": "%", "hint": "For dark caves and dark monitors."},
+   {"id": "lock_on_hit", "kind": "switch", "name": "Lock on when attacking", "start": false, "hint": "Locks the camera on an enemy after your first hit."},
+   {"id": "hud_size", "kind": "slide", "name": "HUD size", "start": 100, "min": 70, "max": 160, "step": 10, "unit": "%", "hint": "Size of the hearts and text on the screen."},
+   {"id": "numbers", "kind": "switch", "name": "Damage numbers", "start": true, "hint": "Shows how much damage you do."},
+   {"id": "bars", "kind": "pick", "name": "Enemy health bars", "start": "all", "picks": [["all", "Always"], ["locked", "Locked on only"], ["off", "Off"]], "hint": "The health bar above enemies."},
+   {"id": "help", "kind": "switch", "name": "Button hints", "start": true, "hint": "Shows the controls at the bottom of the screen."},
+   {"id": "show_fps", "kind": "switch", "name": "Show FPS", "start": true, "hint": "FPS counter in the top right corner."},
+   {"id": "rumble", "kind": "slide", "name": "Controller vibration", "start": 100, "min": 0, "max": 100, "step": 10, "unit": "%", "hint": "Vibration when you hit or get hit."},
+   {"id": "calm", "kind": "switch", "name": "Reduce menu motion", "start": false, "hint": "Menus open right away, without swinging."}
+  ]}
+ ],
+ "presets": {
+  "low": {"shadows": "low", "light": "low", "edges": "fxaa", "grass": 50},
+  "medium": {"shadows": "medium", "light": "medium", "edges": "msaa2", "grass": 80},
+  "high": {"shadows": "high", "light": "high", "edges": "msaa2", "grass": 100},
+  "ultra": {"shadows": "ultra", "light": "high", "edges": "msaa4", "grass": 100}
+ },
+ "shadows": {"low": {"size": 2048, "far": 40}, "medium": {"size": 4096, "far": 60}, "high": {"size": 4096, "far": 90}, "ultra": {"size": 8192, "far": 140}},
+ "words": {"title": "Settings", "back": "Resume", "reset": "Reset to default", "quit": "Quit to desktop", "sure": "Click again to quit", "press": "Press a key...", "on": "On", "off": "Off", "press_hint": "Press any key or mouse button. Esc cancels.", "key_hint": "Click, then press the new key. If it's already used, the two swap."}
+}

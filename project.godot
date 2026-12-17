@@ -1,0 +1,17 @@
+; Working name only. The game has no title yet.
+config_version=5
+
+[application]
+config/name="Island Game"
+run/main_scene="res://game/island/island.tscn"
+config/icon="res://icon.png"
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+
+[physics]
+3d/physics_engine="Jolt Physics"
+common/physics_ticks_per_second=120
+common/physics_interpolation=true

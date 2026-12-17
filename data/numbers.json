@@ -1,0 +1,618 @@
+{
+ "_about": "THE numbers file for Wave's game (16 Dec 2026). One truth for health, damage, XP and boss stages: jobs 4, 12, 13 and the Godot game read these. Started from job3/numbers.json; changed: enemy XP (fits the balanced path), rounds (5 hidden, any 3 count), boss group rules (job 4b tuning). Enemy and boss health and damage are at level 1: multiply by scale.enemyHp / scale.enemyDmg (x1.13 / x1.12) for every level above 1. A designed enemy says which kind it is (small, normal, tough, boss, helper) and stays inside that kind's bands below. Check: python3 shared/tests/numbers_match.py (exits 1 when a job differs). Change a number here first, log it in DECISIONS.md, then in the jobs.",
+ "player": {
+  "hpBase": {
+   "v": 120,
+   "src": "note",
+   "why": "120 max HP at level 1 (c04 0:44:35)"
+  },
+  "hpPerLevel": {
+   "v": 20,
+   "src": "note",
+   "why": "140 at level 2, 160 at level 3 before points (c05 0:51:10, c07 1:16)"
+  },
+  "heartHP": {
+   "v": 40,
+   "src": "note",
+   "why": "3 hearts at level 1 = 120 HP (c00 line 1)"
+  },
+  "hitBase": {
+   "v": 11,
+   "src": "note",
+   "why": "bow hits 10-17 at level 1, typical 11 (c01 0:10:30, c02 0:20:50)"
+  },
+  "hitGrowth": {
+   "v": 1.06,
+   "src": "guess",
+   "why": "x1.06 per level from the level alone; gear does the rest. The footage jump to 17 at level 2 came with a new bow, not the level"
+  },
+  "critChance": {
+   "v": 0.12,
+   "src": "note",
+   "why": "yellow hits now and then, about 1 in 8 (c07 1:13:25, unsure)"
+  },
+  "critMult": {
+   "v": 1.6,
+   "src": "note",
+   "why": "18 normal vs 29 crit = 1.6x (c05 0:52:50)"
+  },
+  "attackEvery": {
+   "v": 1,
+   "src": "guess",
+   "why": "one swing or shot a second while fighting"
+  },
+  "uptime": {
+   "v": 0.75,
+   "src": "guess",
+   "why": "share of the fight spent attacking, not moving or aiming"
+  },
+  "dodgeCost": {
+   "v": 0.5,
+   "src": "guess",
+   "why": "seconds of no attacking per dodge roll"
+  },
+  "potionHeal": {
+   "v": 130,
+   "src": "note",
+   "why": "healing potion restores about 130 HP (c08). Grows with your health: a fixed 130 heals 12% at level 20 and makes solo bosses there unwinnable"
+  },
+  "potions": {
+   "v": 1,
+   "src": "guess",
+   "why": "potions a player spends per fight"
+  },
+  "reviveTime": {
+   "v": 3,
+   "src": "guess",
+   "why": "seconds a friend stands still to pick you up"
+  },
+  "reviveHP": {
+   "v": 0.5,
+   "src": "guess",
+   "why": "share of health you get back up with"
+  }
+ },
+ "enemy": {
+  "small": {
+   "hp": 30,
+   "dmg": 12,
+   "every": 3.2,
+   "xp": 10,
+   "name": "Small enemy",
+   "src": "note",
+   "why": "level 1 slime: 10 leaves 2/3, 55 XP (c02 0:24:50). XP was 55 (footage); now 10 so the balanced path holds",
+   "attack": {
+    "warning_ms": 700,
+    "hit_ms": 250,
+    "rest_ms": 900,
+    "range_m": 2,
+    "src": "guess",
+    "why": "every attack warns first, then a short hit window, then a rest you can punish; tune in job 4"
+   },
+   "attackEvery_s": 3.2,
+   "kind": "small"
+  },
+  "standard": {
+   "hp": 50,
+   "dmg": 18,
+   "every": 2.8,
+   "xp": 15,
+   "name": "Normal enemy",
+   "src": "note",
+   "why": "level 1-2 fighter: 4-5 hits, about 18-22 per hit, 61-121 XP (c05 0:53:40). XP was 85 (footage); now 15, the path's average kill on map 1",
+   "attack": {
+    "warning_ms": 650,
+    "hit_ms": 250,
+    "rest_ms": 800,
+    "range_m": 2,
+    "src": "guess",
+    "why": "every attack warns first, then a short hit window, then a rest you can punish; tune in job 4"
+   },
+   "attackEvery_s": 2.8,
+   "kind": "normal"
+  },
+  "elite": {
+   "hp": 90,
+   "dmg": 30,
+   "every": 3,
+   "xp": 30,
+   "name": "Tough enemy",
+   "src": "note",
+   "why": "dungeon skeleton: 4+ hits over 25 s, 142-160 XP (c02 0:21:15, c10 1:47:35). XP was 160 (footage); now 30, worth two normal kills",
+   "attack": {
+    "warning_ms": 900,
+    "hit_ms": 300,
+    "rest_ms": 1100,
+    "range_m": 2,
+    "src": "guess",
+    "why": "every attack warns first, then a short hit window, then a rest you can punish; tune in job 4"
+   },
+   "attackEvery_s": 3,
+   "kind": "tough"
+  },
+  "boss": {
+   "hp": 1150,
+   "dmg": 10,
+   "every": 2.6,
+   "xp": 1200,
+   "name": "Boss",
+   "src": "guess",
+   "why": "Wave: a section boss lasts 2.5 to 3 min alone, in three stages (66% and 33%). 1150 health and an average hit of 10 at level 1 (17.6 at level 6, the first boss on map 6). Group rules in bossGroup.",
+   "attack": {
+    "warning_ms": 1000,
+    "hit_ms": 300,
+    "rest_ms": 900,
+    "range_m": 4,
+    "src": "guess",
+    "why": "every attack warns first, then a short hit window, then a rest you can punish; tune in job 4"
+   },
+   "attackEvery_s": 2.6,
+   "kind": "boss"
+  }
+ },
+ "boss": {
+  "swapEvery": {
+   "v": 6,
+   "src": "guess",
+   "why": "seconds before the boss picks a new player to chase"
+  },
+  "defFloor": {
+   "v": 0.6,
+   "src": "guess",
+   "why": "ours: armour counts as at least 60% of a fair set, so a weak friend is not knocked down all fight"
+  },
+  "soloGetUp": {
+   "v": 1,
+   "src": "guess",
+   "why": "ours: alone, you get back up once per boss fight (friends do this for you in co-op)"
+  },
+  "stages": {
+   "v": [
+    1,
+    0.66,
+    0.33
+   ],
+   "src": "plan",
+   "why": "Wave: three stages; a new stage starts at 66% and 33% of the boss's health"
+  }
+ },
+ "scale": {
+  "enemyHp": {
+   "v": 1.13,
+   "src": "guess",
+   "why": "enemy health x1.13 per level, so level 30 is about 35x level 1 and level 50 still reads in thousands (was 1.22 in the first draft, which gives 320x by level 30)"
+  },
+  "enemyDmg": {
+   "v": 1.12,
+   "src": "guess",
+   "why": "enemy damage x1.12 per level; armour steps keep the hits it takes to knock you down about the same all game"
+  },
+  "diffDealt": {
+   "v": 0.12,
+   "src": "guess",
+   "why": "+12% damage per level you are above the enemy, -12% below"
+  },
+  "diffTaken": {
+   "v": 0.15,
+   "src": "note",
+   "why": "a level 4 enemy nearly killed a level 2 player in 10 s (c07 1:13:30): being under-levelled hurts"
+  },
+  "syncAbove": {
+   "v": 2,
+   "src": "guess",
+   "why": "plan: stronger friends are pulled down to island level +2"
+  }
+ },
+ "coop": {
+  "normal": {
+   "v": [
+    0.4,
+    0.35,
+    0.25,
+    0.2,
+    0.2
+   ],
+   "src": "plan",
+   "why": "PLAN.md and coop_math.py"
+  },
+  "boss": {
+   "v": [
+    0.6,
+    0.5,
+    0.4,
+    0.35,
+    0.3
+   ],
+   "src": "plan",
+   "why": "PLAN.md and coop_math.py"
+  }
+ },
+ "path": {
+  "xpNeedNotes": {
+   "v": [
+    1635,
+    2196,
+    2657
+   ],
+   "src": "note",
+   "why": "XP bar 1628/1635, 559/2196, 30/2657 (c04 0:44:35, c05 0:51:10, c07 1:16)"
+  },
+  "xpGrowth": {
+   "v": 1.2,
+   "src": "guess",
+   "why": "footage steps 1635 -> 2196 -> 2657, then +20% a level; with 45-60 min maps, rewards per kill drop (15 on map 1) and 4 rounds of 200 XP carry a third of the XP"
+  },
+  "killXp": {
+   "v": 15,
+   "src": "guess",
+   "why": "average kill on map 1 (small 10, normal 15, tough 30); was 70 from the footage"
+  },
+  "killXpGrowth": {
+   "v": 1.19,
+   "src": "guess",
+   "why": "kill, round and boss XP grow x1.19 a map (job 3 balanced path); was 1.3 from the footage"
+  },
+  "killsPerMin": {
+   "v": 1.2,
+   "src": "note",
+   "why": "1-1.7 kills a minute in mixed play (c08, c11)"
+  },
+  "mapMinutes": {
+   "v": [
+    45,
+    45,
+    45,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "src": "plan",
+   "why": "Wave: 45-60 min per map of things worth doing, not longer grinding; 30 maps take about 27 hours (Portal Knights main story about 21)"
+  },
+  "roundXp": {
+   "v": 267,
+   "src": "guess",
+   "why": "job 3's 4 x 200 XP on map 1 shared over the 3 rounds that count, so the path stays the same; grows with rewards (x1.19 a map)"
+  },
+  "otherXpPerMin": {
+   "v": 20,
+   "src": "note",
+   "why": "mining veins about 60, talking 55, quests (c07, c12)"
+  },
+  "presets": {
+   "src": "mixed",
+   "why": "footage = numbers read in the notes; ours = our recommendation",
+   "foot": {
+    "kxp": 70,
+    "kpm": 1.2,
+    "rounds": 0,
+    "rxp": 0,
+    "oxp": 20,
+    "xg": 1.3,
+    "glag": 0,
+    "mins": [
+     45,
+     45,
+     45,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60
+    ]
+   },
+   "ours": {
+    "kxp": 15,
+    "kpm": 1,
+    "rounds": 3,
+    "rxp": 267,
+    "oxp": 5,
+    "xg": 1.19,
+    "glag": 0,
+    "mins": [
+     45,
+     45,
+     45,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60,
+     60
+    ]
+   }
+  },
+  "bossFrom": {
+   "v": 6,
+   "src": "plan",
+   "why": "set 1 copies the footage, which has no boss; from map 6 on, every third map ends in a boss (PLAN sets 4-10: a boss each)"
+  },
+  "roundsHidden": {
+   "v": 5,
+   "src": "plan",
+   "why": "Wave: 5 hidden on each island, any 3 open the portal"
+  },
+  "roundsCounted": {
+   "v": 3,
+   "src": "plan",
+   "why": "Wave: XP balanced so a player who does only 3 is never behind; rounds 4 and 5 give a special reward (kite part, look, recipe), no XP you need"
+  }
+ },
+ "lab": {
+  "runs": 400,
+  "dt_s": 0.05,
+  "maxFight_s": 300,
+  "maxBoss_s": 600,
+  "hitChanceDefault": 0.85,
+  "dodgeDefault": 0.6,
+  "src": "guess",
+  "why": "simulation settings and the starting hit and dodge chance"
+ },
+ "gear": {
+  "_about": "Gear comes in one step per section of 3 maps (10 sections for maps 1-30). A step multiplies what a fair set of that section does. Gear 100% on the sliders means the step that fits your level. The last map of each section (map 3's town first) sells the next set, so a section starts at full strength.",
+  "levelsPerSection": {
+   "v": 3,
+   "src": "plan",
+   "why": "PLAN: 30 maps in 10 sets of 3, one section per set, levels 1-30"
+  },
+  "weapon": {
+   "v": [
+    1,
+    1.21,
+    1.47,
+    1.78,
+    2.15,
+    2.61,
+    3.16,
+    3.82,
+    4.63,
+    5.61
+   ],
+   "src": "guess",
+   "why": "+21% across a section = (1.13/1.06)^3, given as +6.6% on each of its 3 maps, so a fair weapon kills a normal enemy in about 4.5 hits at every level 1-30"
+  },
+  "armour": {
+   "v": [
+    1,
+    1.08,
+    1.17,
+    1.26,
+    1.43,
+    1.74,
+    2.15,
+    2.7,
+    3.43,
+    4.39
+   ],
+   "src": "guess",
+   "why": "armour multiplies health; sized so a normal enemy needs about 7 to 9 hits to knock you down all game, with at least +8% a step so new armour always matters"
+  },
+  "afterLast": {
+   "v": 1.21,
+   "src": "guess",
+   "why": "sections past 10 keep growing by this much a step, so maps 31+ need no new rule"
+  },
+  "tooStrongHits": {
+   "v": 3,
+   "src": "guess",
+   "why": "warn if a fair weapon kills a normal enemy in under 3 hits: early gear is too strong and later steps run out of room"
+  },
+  "perMap": {
+   "v": true,
+   "src": "plan",
+   "why": "Wave: the +21% of a section comes as a small upgrade on every map (about +6.6%), not one jump"
+  },
+  "playChangeMap": {
+   "v": 3,
+   "src": "plan",
+   "why": "Wave: the third upgrade in each section also changes how the weapon plays"
+  }
+ },
+ "_owner": "job 4b keeps this file. Ask through the coordinator before changing it.",
+ "kinds": {
+  "_what": "Bands a designed enemy must stay inside, at level 1. hp and each attack's damage are x the kind's value; xp is x the kind's xp. A boss's average attack damage must be within avgDamage of enemy.boss.dmg, and no single attack above maxAttack x it (a mark in a group adds bossGroup.markDamage on top in play, not in data).",
+  "small": {
+   "from": "small",
+   "hp": [
+    0.7,
+    1.5
+   ],
+   "damage": [
+    0.6,
+    2.0
+   ],
+   "xp": [
+    0.8,
+    1.2
+   ]
+  },
+  "normal": {
+   "from": "standard",
+   "hp": [
+    0.7,
+    1.5
+   ],
+   "damage": [
+    0.6,
+    2.0
+   ],
+   "xp": [
+    0.8,
+    1.2
+   ]
+  },
+  "tough": {
+   "from": "elite",
+   "hp": [
+    0.7,
+    1.5
+   ],
+   "damage": [
+    0.6,
+    1.6
+   ],
+   "xp": [
+    0.8,
+    1.2
+   ]
+  },
+  "boss": {
+   "from": "boss",
+   "hp": [
+    0.95,
+    1.05
+   ],
+   "avgDamage": [
+    0.75,
+    1.3
+   ],
+   "maxAttack": 2.5,
+   "xp": [
+    0.95,
+    1.05
+   ],
+   "stages": [
+    1,
+    0.66,
+    0.33
+   ]
+  },
+  "helper": {
+   "from": "standard",
+   "hp": [
+    1.3,
+    1.7
+   ],
+   "damage": [
+    1.6,
+    2.4
+   ],
+   "xp": [
+    0,
+    0.1
+   ],
+   "why": "helpers are normal enemies with bossGroup.helpers.health and .damage; their health comes out of the boss, so they give (almost) no XP"
+  },
+  "why": "First guesses by job 4b from the designs we have (hp 35-110, hits 12-34 at level 1). Enemies keep their own personality inside a band; the bands keep every fight on job 3's balanced path."
+ },
+ "bossGroup": {
+  "_what": "Group rules for every boss (job 4b, tuned in job4/balance, proven by job4/balance/test.js). Lists are for 1, 2, 3, 4 players. Boss health rule, attack timing and warnings are the same for every group size (Wave).",
+  "markEvery": [
+   4,
+   4,
+   5,
+   3
+  ],
+  "markTargets": [
+   1,
+   2,
+   2,
+   3
+  ],
+  "markArea": [
+   0.6,
+   1,
+   1,
+   1
+  ],
+  "markDamage": [
+   1,
+   2.3,
+   1,
+   1
+  ],
+  "helpersAtStart": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "helpersPerStage": [
+   0,
+   0,
+   3,
+   4
+  ],
+  "helpers": {
+   "kind": "standard",
+   "health": 1.5,
+   "damage": 2
+  },
+  "rules": {
+   "reviverCanDodge": false,
+   "helperTarget": "reviver",
+   "helperReviverChance": 0.7,
+   "reviveAddPerKnock": 0,
+   "bleedOut_s": 0,
+   "runBack_s": 0
+  },
+  "why": "markEvery: every Nth boss attack is a mark instead of a normal hit (same wind-up and warning). markTargets players get a circle under them and must step out or roll; markArea = chance a marked player is inside it if they don't roll (solo keeps job 3's area attack); markDamage = x the boss hit. Helpers join at the start and at 66%/33%, take their health from the boss, hit twice as hard as a normal enemy and go for whoever is picking a friend up. Picking up takes 3 s standing still; rolling cancels it."
+ }
+}

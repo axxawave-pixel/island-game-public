@@ -1,0 +1,92 @@
+{
+ "_about": "Items are data: a new item is a new entry, never new code. stack = most in one bag slot. Names live in text_en.json under item_<id>. src guess = ours, to tune. Kite parts (Wave 16 Dec): found and crafted, kitePart says where it goes; the kite is looks and wind warning only, so it is not one of the 8 gear slots.",
+ "items": {
+  "block_peat": {
+   "kind": "block",
+   "stack": 99,
+   "src": "guess"
+  },
+  "block_stone": {
+   "kind": "block",
+   "stack": 99,
+   "src": "guess"
+  },
+  "wood_log": {
+   "kind": "material",
+   "stack": 99,
+   "src": "guess"
+  },
+  "ore_copper": {
+   "kind": "material",
+   "stack": 99,
+   "src": "guess"
+  },
+  "bar_copper": {
+   "kind": "material",
+   "stack": 99,
+   "src": "guess"
+  },
+  "reed_fibre": {
+   "kind": "material",
+   "stack": 99,
+   "src": "guess"
+  },
+  "potion_heal": {
+   "kind": "potion",
+   "stack": 10,
+   "src": "guess"
+  },
+  "tool_pick_copper": {
+   "kind": "tool",
+   "stack": 1,
+   "slot": "main_hand",
+   "src": "guess"
+  },
+  "weapon_blade_1": {
+   "kind": "weapon",
+   "stack": 1,
+   "slot": "main_hand",
+   "class": "blade",
+   "src": "guess"
+  },
+  "armour_chest_1": {
+   "kind": "armour",
+   "stack": 1,
+   "slot": "chest",
+   "src": "guess"
+  },
+  "trinket_lamp": {
+   "kind": "trinket",
+   "stack": 1,
+   "slot": "ring",
+   "src": "guess",
+   "why": "a sure drop example for the pity rule"
+  },
+  "kite_sail_plain": {
+   "kind": "kite_part",
+   "kitePart": "sail",
+   "stack": 1,
+   "src": "guess",
+   "why": "the kite every player starts with"
+  },
+  "kite_tail_ribbon": {
+   "kind": "kite_part",
+   "kitePart": "tail",
+   "stack": 1,
+   "src": "guess"
+  },
+  "kite_frame_reed": {
+   "kind": "kite_part",
+   "kitePart": "frame",
+   "stack": 1,
+   "src": "guess"
+  },
+  "kite_sail_storm": {
+   "kind": "kite_part",
+   "kitePart": "sail",
+   "stack": 1,
+   "src": "guess",
+   "why": "example round 4 reward"
+  }
+ }
+}

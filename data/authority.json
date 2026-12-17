@@ -1,0 +1,33 @@
+{
+ "_about": "Split authority (STANDARDS rule 4, Wave 15 Dec 9:26 PM). Each PC decides its own dodges and whether its own hits landed; the host decides enemy health, deaths, loot, rounds, blocks and targets. The host throws out only impossible numbers. Limits below are generous guesses.",
+ "attackLead_ms": {
+  "v": 150,
+  "src": "guess",
+  "why": "the host sends an attack this far ahead of its start time so every PC shows the warning in step; job 6 tests it at 200 ms"
+ },
+ "maxReach_m": {
+  "v": 45,
+  "src": "guess",
+  "why": "longest bow shot plus slack; a hit claimed from further away is impossible"
+ },
+ "minHitGap_ms": {
+  "v": 60,
+  "src": "guess",
+  "why": "no weapon starts two attacks on the same enemy faster than this. Counted per player and enemy, between different attacks: one swing may hit several enemies, and a fan's arrows may all hit"
+ },
+ "maxClockSkew_ms": {
+  "v": 1500,
+  "src": "guess",
+  "why": "a hit claimed from further in the past or future than this is thrown out"
+ },
+ "targetWander": {
+  "v": 0.25,
+  "src": "guess",
+  "why": "share of enemy target picks that go to someone other than the biggest threat, so nobody is chased all fight"
+ },
+ "attackKeep_ms": {
+  "v": 5000,
+  "src": "guess",
+  "why": "an enemy attack is forgotten this long after it ends (warning, hit and rest); later reports about it are ignored. Stops the list growing all evening"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "_about": "Every player attack the host may get a hit claim for. dmg1 = damage at level 1 with no gear growth, copied from job 4's data/classes.json (test_attacks_match_job4 checks they still match). The real hit grows with level and gear like a normal hit: dmg1 / player.hitBase times the normal hit. parts = how many separate hits one use can land on the same enemy (arrows in a fan). A third sword hit can crit like any hit.",
+ "basic":        {"dmg1": 11, "parts": 1, "src": "numbers.json player.hitBase"},
+ "sword_1":      {"dmg1": 12, "parts": 1, "src": "job4 blade.combo[0]"},
+ "sword_2":      {"dmg1": 12, "parts": 1, "src": "job4 blade.combo[1]"},
+ "sword_3":      {"dmg1": 20, "parts": 1, "src": "job4 blade.combo[2]"},
+ "charge":       {"dmg1": 14, "parts": 1, "src": "job4 blade.abilities Shoulder charge"},
+ "catch":        {"dmg1": 36, "parts": 1, "src": "job4 blade.abilities Catch"},
+ "bow_shot":     {"dmg1": 17, "parts": 1, "src": "job4 bow.shot.maxDmg (full draw)"},
+ "pin":          {"dmg1": 10, "parts": 1, "src": "job4 bow.abilities Pin"},
+ "hop_back_fan": {"dmg1": 8,  "parts": 5, "src": "job4 bow.abilities Hop back, 5 arrows"},
+ "spark_bolt":   {"dmg1": 8,  "parts": 1, "src": "job4 spark.bolt"},
+ "sun_mark":     {"dmg1": 34, "parts": 1, "src": "job4 spark.abilities Sun mark"},
+ "mirage_pop":   {"dmg1": 12, "parts": 1, "src": "job4 spark.abilities Mirage popDmg"}
+}

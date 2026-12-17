@@ -1,0 +1,8 @@
+{
+ "_about": "Input timing, one truth for every build (Wave, 16 Dec, from the job 4 arena bugs). Web builds read this through shared/js/input_steps.js; job 13 copies it with tools/sync_numbers.sh. Same {v, src, why} form as job13/data/input.json.",
+ "stepHz": {"v": 120, "src": "Wave", "why": "the game steps 120 times a second whatever the screen does"},
+ "pressBuffer_s": {"v": 0.15, "src": "Wave", "why": "a press that comes a little early is kept this long and done as soon as it's allowed"},
+ "coyote_s": {"v": 0.1, "src": "Wave", "why": "you can still jump this long after walking off an edge"},
+ "maxStepsPerFrame": {"v": 8, "src": "guess", "why": "after a long freeze, run at most this many steps in one frame so the game catches up instead of locking up"},
+ "blendTeleport_m": {"v": 2.0, "src": "picked without asking (job 4)", "why": "if something moved further than this in one step it was placed, not moved, so it is drawn at its new spot without blending"}
+}

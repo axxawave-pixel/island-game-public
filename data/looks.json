@@ -1,0 +1,89 @@
+{
+ "_about": "Every choice for the hero's look. A look is a small dictionary of ids (see HeroLook), so it can be saved and sent to friends. Colours are hex. Eye, mouth and brow numbers are drawn by game/hero/face.gdshader, in metres on the head.",
+ "default": {"body": "boy", "hair": "messy", "hair_color": "chestnut", "beard": "none", "skin": "honey", "eye_shape": "round", "eye_color": "hazel", "mouth": "smirk", "brow": "soft", "mark": "freckles", "ears": "round", "outfit": "moss_ochre"},
+ "bodies": [
+  {"id": "boy", "name": "Boy", "shoulder": 1.0, "waist": 1.0, "hip": 1.0, "hem": 1.0, "chest_z": 1.0, "leg": 1.0, "lash": 0.0, "brow_h": 0.0},
+  {"id": "girl", "name": "Girl", "shoulder": 0.93, "waist": 0.9, "hip": 1.1, "hem": 1.28, "chest_z": 0.97, "leg": 0.96, "lash": 0.35, "brow_h": 0.004}
+ ],
+ "hair": [
+  {"id": "messy", "name": "Messy"}, {"id": "curls", "name": "Curls"}, {"id": "long", "name": "Long"}, {"id": "bob", "name": "Bob"},
+  {"id": "ponytail", "name": "Ponytail"}, {"id": "bun", "name": "Top bun"}, {"id": "mohawk", "name": "Mohawk"}, {"id": "braids", "name": "Two braids"},
+  {"id": "afro", "name": "Afro"}, {"id": "buzz", "name": "Buzz"}, {"id": "spiky", "name": "Spiky"}, {"id": "sweep", "name": "Side sweep"}
+ ],
+ "beards": [
+  {"id": "none", "name": "None"}, {"id": "stubble", "name": "Stubble"}, {"id": "moustache", "name": "Moustache"}, {"id": "goatee", "name": "Goatee"},
+  {"id": "full", "name": "Full"}, {"id": "long", "name": "Long"}
+ ],
+ "hair_colors": [
+  {"id": "ink", "c": "#1f1b1e", "tip": "#3a3236"}, {"id": "soft_black", "c": "#2c2420", "tip": "#4a3c34"}, {"id": "dark_brown", "c": "#3d2a1e", "tip": "#61442e"},
+  {"id": "chestnut", "c": "#5e3a22", "tip": "#8c5c36"}, {"id": "auburn", "c": "#7a3420", "tip": "#a95a34"}, {"id": "copper", "c": "#a8501f", "tip": "#d9823a"},
+  {"id": "ginger", "c": "#c2652a", "tip": "#eba04c"}, {"id": "honey", "c": "#a37a3a", "tip": "#d9b266"}, {"id": "golden", "c": "#c9a04a", "tip": "#f0d484"},
+  {"id": "sand", "c": "#bfa57a", "tip": "#e6d3a8"}, {"id": "platinum", "c": "#d8cfb4", "tip": "#f6f0dc"}, {"id": "ash", "c": "#8f8c88", "tip": "#bdb9b2"},
+  {"id": "snow", "c": "#d9d6d0", "tip": "#fbf8f2"}, {"id": "storm_blue", "c": "#2f4d6b", "tip": "#5886a8"}, {"id": "moss", "c": "#4d6a38", "tip": "#80a058"},
+  {"id": "faded_rose", "c": "#a8566a", "tip": "#d88a98"}
+ ],
+ "skins": [
+  {"id": "porcelain", "c": "#f6d9c4"}, {"id": "fair", "c": "#f0c9a8"}, {"id": "light", "c": "#e8b88f"}, {"id": "sand", "c": "#deaa7c"},
+  {"id": "honey", "c": "#d49a68"}, {"id": "golden", "c": "#c98a56"}, {"id": "tan", "c": "#b4733f"}, {"id": "olive", "c": "#a7794c"},
+  {"id": "bronze", "c": "#8f5a34"}, {"id": "brown", "c": "#774526"}, {"id": "deep_brown", "c": "#6a3b24"}, {"id": "ebony", "c": "#523020"}
+ ],
+ "eye_shapes": [
+  {"id": "round", "w": 0.072, "h": 0.07, "slant": 0.0, "lid": 0.1, "lid_slope": 0.0, "lash": 0.014, "wing": 0.0, "iris": 0.9, "sparkle": 0},
+  {"id": "wide", "w": 0.08, "h": 0.076, "slant": 0.04, "lid": 0.05, "lid_slope": 0.0, "lash": 0.014, "wing": 0.0, "iris": 0.95, "sparkle": 0},
+  {"id": "almond", "w": 0.082, "h": 0.056, "slant": 0.14, "lid": 0.08, "lid_slope": 0.0, "lash": 0.014, "wing": 0.012, "iris": 0.9, "sparkle": 0},
+  {"id": "sleepy", "w": 0.076, "h": 0.062, "slant": -0.05, "lid": 0.3, "lid_slope": -0.12, "lash": 0.015, "wing": 0.0, "iris": 0.95, "sparkle": 0},
+  {"id": "sharp", "w": 0.08, "h": 0.05, "slant": 0.24, "lid": 0.2, "lid_slope": 0.3, "lash": 0.015, "wing": 0.01, "iris": 0.9, "sparkle": 0},
+  {"id": "cat", "w": 0.086, "h": 0.056, "slant": 0.2, "lid": 0.1, "lid_slope": 0.0, "lash": 0.016, "wing": 0.026, "iris": 0.92, "sparkle": 0},
+  {"id": "small", "w": 0.056, "h": 0.054, "slant": 0.0, "lid": 0.06, "lid_slope": 0.0, "lash": 0.012, "wing": 0.0, "iris": 1.0, "sparkle": 0},
+  {"id": "sparkle", "w": 0.08, "h": 0.082, "slant": 0.02, "lid": 0.04, "lid_slope": 0.0, "lash": 0.014, "wing": 0.0, "iris": 1.0, "sparkle": 1},
+  {"id": "droopy", "w": 0.074, "h": 0.064, "slant": -0.18, "lid": 0.12, "lid_slope": -0.25, "lash": 0.013, "wing": 0.0, "iris": 0.92, "sparkle": 0},
+  {"id": "calm", "w": 0.082, "h": 0.05, "slant": 0.04, "lid": 0.2, "lid_slope": 0.0, "lash": 0.014, "wing": 0.008, "iris": 0.9, "sparkle": 0}
+ ],
+ "eye_colors": [
+  {"id": "dark_brown", "c": "#3b2216"}, {"id": "brown", "c": "#6b3f1f"}, {"id": "amber", "c": "#b8761c"}, {"id": "hazel", "c": "#8a6a2a"},
+  {"id": "copper", "c": "#a04a22"}, {"id": "moss", "c": "#5a7a30"}, {"id": "green", "c": "#2f8a4a"}, {"id": "sea_green", "c": "#2f8f80"},
+  {"id": "sky", "c": "#4a8ad0"}, {"id": "blue", "c": "#2f5ab8"}, {"id": "steel", "c": "#6f8aa0"}, {"id": "grey", "c": "#8a8f94"},
+  {"id": "black", "c": "#15110f"}, {"id": "plum", "c": "#7a3a6a"}
+ ],
+ "mouths": [
+  {"id": "smile", "curve": 0.7, "skew": 0.0, "open": 0.0, "w": 0.06, "thick": 0.0048, "teeth": 0, "tongue": 0, "round": 0},
+  {"id": "soft_smile", "curve": 0.35, "skew": 0.0, "open": 0.0, "w": 0.045, "thick": 0.0044, "teeth": 0, "tongue": 0, "round": 0},
+  {"id": "wide_smile", "curve": 0.9, "skew": 0.0, "open": 0.0, "w": 0.085, "thick": 0.0052, "teeth": 0, "tongue": 0, "round": 0},
+  {"id": "grin", "curve": 0.55, "skew": 0.0, "open": 0.026, "w": 0.07, "thick": 0.0048, "teeth": 1, "tongue": 0, "round": 0},
+  {"id": "teeth", "curve": 0.3, "skew": 0.0, "open": 0.02, "w": 0.062, "thick": 0.0046, "teeth": 1, "tongue": 0, "round": 0},
+  {"id": "smirk", "curve": 0.5, "skew": 0.6, "open": 0.0, "w": 0.05, "thick": 0.0048, "teeth": 0, "tongue": 0, "round": 0},
+  {"id": "flat", "curve": 0.0, "skew": 0.0, "open": 0.0, "w": 0.045, "thick": 0.0046, "teeth": 0, "tongue": 0, "round": 0},
+  {"id": "frown", "curve": -0.55, "skew": 0.0, "open": 0.0, "w": 0.05, "thick": 0.0048, "teeth": 0, "tongue": 0, "round": 0},
+  {"id": "small_o", "curve": 0.0, "skew": 0.0, "open": 0.016, "w": 0.02, "thick": 0.0042, "teeth": 0, "tongue": 0, "round": 1},
+  {"id": "cheeky", "curve": 0.7, "skew": 0.2, "open": 0.03, "w": 0.06, "thick": 0.0048, "teeth": 0, "tongue": 1, "round": 0}
+ ],
+ "brows": [
+  {"id": "soft", "y": 0.346, "x0": 0.075, "x1": 0.2, "thick": 0.0085, "taper": 0.7, "in_dy": 0.0, "out_dy": -0.006, "arch": 0.012},
+  {"id": "straight", "y": 0.342, "x0": 0.07, "x1": 0.2, "thick": 0.0085, "taper": 0.85, "in_dy": 0.0, "out_dy": 0.0, "arch": 0.0},
+  {"id": "thick", "y": 0.340, "x0": 0.065, "x1": 0.205, "thick": 0.0145, "taper": 0.6, "in_dy": 0.0, "out_dy": -0.004, "arch": 0.008},
+  {"id": "angry", "y": 0.37, "x0": 0.07, "x1": 0.205, "thick": 0.012, "taper": 0.7, "in_dy": -0.022, "out_dy": 0.012, "arch": 0.0},
+  {"id": "raised", "y": 0.360, "x0": 0.08, "x1": 0.195, "thick": 0.0085, "taper": 0.7, "in_dy": 0.004, "out_dy": -0.012, "arch": 0.02},
+  {"id": "thin", "y": 0.38, "x0": 0.08, "x1": 0.195, "thick": 0.0048, "taper": 0.6, "in_dy": 0.0, "out_dy": -0.004, "arch": 0.014},
+  {"id": "worried", "y": 0.340, "x0": 0.07, "x1": 0.2, "thick": 0.009, "taper": 0.7, "in_dy": 0.02, "out_dy": -0.012, "arch": 0.004},
+  {"id": "bushy", "y": 0.342, "x0": 0.06, "x1": 0.21, "thick": 0.019, "taper": 0.5, "in_dy": 0.0, "out_dy": -0.008, "arch": 0.01}
+ ],
+ "marks": [
+  {"id": "none", "name": "None", "n": 0}, {"id": "brow_scar", "name": "Brow scar", "n": 1}, {"id": "cheek_scar", "name": "Cheek scar", "n": 2},
+  {"id": "freckles", "name": "Freckles", "n": 3}, {"id": "mole", "name": "Beauty mark", "n": 4}, {"id": "war_stripe", "name": "Ochre stripe", "n": 5},
+  {"id": "soot", "name": "Soot smudge", "n": 6}, {"id": "plaster", "name": "Plaster", "n": 7}
+ ],
+ "ears": [
+  {"id": "round", "w": 0.03, "h": 0.082, "d": 0.062, "back": 0.1, "tip": 0.0},
+  {"id": "pointy", "w": 0.026, "h": 0.09, "d": 0.056, "back": 0.45, "tip": 0.08},
+  {"id": "big", "w": 0.032, "h": 0.1, "d": 0.074, "back": 0.5, "tip": 0.0},
+  {"id": "small", "w": 0.024, "h": 0.064, "d": 0.048, "back": 0.0, "tip": 0.0}
+ ],
+ "outfits": [
+  {"id": "moss_ochre", "name": "Moss and ochre", "tunic": "#58704a", "trim": "#d7a84a", "trousers": "#4b5470", "boots": "#6a4528", "belt": "#7a5232", "scarf": "#bd3a2c"},
+  {"id": "sea_sand", "name": "Sea and sand", "tunic": "#4d7088", "trim": "#e3cd96", "trousers": "#6a5a46", "boots": "#5a3b24", "belt": "#744c2e", "scarf": "#bd3a2c"},
+  {"id": "brick_cream", "name": "Brick and cream", "tunic": "#9a4a38", "trim": "#eadcb4", "trousers": "#3f4a40", "boots": "#4e3322", "belt": "#6e4a30", "scarf": "#d8a040"},
+  {"id": "ink_gold", "name": "Ink and gold", "tunic": "#34405c", "trim": "#d9ac4e", "trousers": "#4e4036", "boots": "#3b2a1e", "belt": "#6a4a2e", "scarf": "#bd3a2c"},
+  {"id": "plum_rope", "name": "Berry and rope", "tunic": "#8a3a58", "trim": "#d9c08a", "trousers": "#524a40", "boots": "#5a3c28", "belt": "#704a30", "scarf": "#e0b050"},
+  {"id": "storm_grey", "name": "Storm grey", "tunic": "#6c7480", "trim": "#c46a3a", "trousers": "#3f3a3a", "boots": "#493123", "belt": "#6a482e", "scarf": "#bd3a2c"}
+ ]
+}

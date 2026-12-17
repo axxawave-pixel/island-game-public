@@ -1,2 +1,5 @@
-# island-game-public
-A smaller public copy of the island game source
+# Island Game
+
+A small Godot game project containing the game code, data, rules, and tests.
+
+Open `project.godot` in Godot to run the project.

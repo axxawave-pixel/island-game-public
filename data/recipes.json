@@ -1,0 +1,64 @@
+{
+ "_about": "Crafting is data. A bench uses your bag first, then chests within chestReach_m of the bench. Nothing is taken unless the whole recipe can be made.",
+ "chestReach_m": {
+  "v": 8,
+  "src": "guess",
+  "why": "chests in the same room as the bench count, like a real workshop"
+ },
+ "recipes": {
+  "recipe_bar_copper": {
+   "station": "station_furnace",
+   "needs": {
+    "ore_copper": 2,
+    "wood_log": 1
+   },
+   "makes": {
+    "bar_copper": 1
+   },
+   "src": "guess"
+  },
+  "recipe_pick_copper": {
+   "station": "station_bench",
+   "needs": {
+    "bar_copper": 3,
+    "wood_log": 2
+   },
+   "makes": {
+    "tool_pick_copper": 1
+   },
+   "src": "guess"
+  },
+  "recipe_potion_heal": {
+   "station": "station_bench",
+   "needs": {
+    "reed_fibre": 3
+   },
+   "makes": {
+    "potion_heal": 2
+   },
+   "src": "guess"
+  },
+  "recipe_blade_1": {
+   "station": "station_bench",
+   "needs": {
+    "bar_copper": 4,
+    "wood_log": 1
+   },
+   "makes": {
+    "weapon_blade_1": 1
+   },
+   "minLevel": 2,
+   "src": "guess"
+  },
+  "recipe_kite_tail_ribbon": {
+   "station": "station_bench",
+   "needs": {
+    "reed_fibre": 4
+   },
+   "makes": {
+    "kite_tail_ribbon": 1
+   },
+   "src": "guess"
+  }
+ }
+}

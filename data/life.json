@@ -1,0 +1,7 @@
+{
+ "_about": "Player health in co-op (Wave, 16 Dec): each player's own PC keeps its own health and tells the host after every hit, so everyone sees the same hearts. Your PC says when you go down. The host handles pick-ups, everyone down, and dropped internet while down. Heals and pick-ups must never get lost. Pick-up time and health come from numbers.json (player.reviveTime, player.reviveHP).",
+ "resend_ms": {"v": 500, "src": "guess", "why": "a heal or pick-up the player's PC has not confirmed is sent again this often until it is"},
+ "dropLeave_s": {"v": 60, "src": "guess", "why": "a player whose internet has been gone this long counts as having left the fight (boss health shrinks as in Fight.leave). Shorter drops change nothing"},
+ "hostDodgeWindow_ms": {"v": 420, "src": "guess", "why": "host-decides-everything mode only: a roll keeps you safe this long after the host receives the press (Blade roll 0.42 s)"},
+ "hostReachSlack_m": {"v": 0.5, "src": "guess", "why": "host-decides-everything mode only: extra reach the host allows on a swing, because positions arrive a little late"}
+}

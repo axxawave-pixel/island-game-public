@@ -1,0 +1,39 @@
+{
+ "_about": "Bag and gear. Gear slots are fixed by STANDARDS rule 6.",
+ "bagSlots": {
+  "v": 40,
+  "src": "guess",
+  "why": "room for a long map without sorting every few minutes"
+ },
+ "gearSlots": {
+  "v": [
+   "head",
+   "chest",
+   "arms",
+   "legs",
+   "cape",
+   "ring",
+   "main_hand",
+   "off_hand"
+  ],
+  "src": "plan",
+  "why": "STANDARDS rule 6"
+ },
+ "kiteParts": {
+  "v": [
+   "sail",
+   "frame",
+   "tail"
+  ],
+  "src": "plan",
+  "why": "Wave: each player has their own colour, shape and tail; parts are found and made"
+ },
+ "kiteStart": {
+  "v": {
+   "sail": "kite_sail_plain",
+   "frame": "",
+   "tail": ""
+  },
+  "src": "guess"
+ }
+}
